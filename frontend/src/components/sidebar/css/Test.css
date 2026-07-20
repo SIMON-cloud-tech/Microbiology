@@ -1,0 +1,202 @@
+/* frontend/src/components/main/css/Tests.css */
+.tests-container {
+  padding: 1rem 0;
+}
+
+.tests-inputs {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.input-group input {
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.microbe-buttons {
+  display: flex;
+  gap: 0;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.microbe-btn {
+  flex: 1;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-right: 1px solid #d1d5db;
+}
+
+.microbe-btn:last-child { border-right: none; }
+
+.microbe-btn:hover { background: #e2e8f0; }
+.microbe-btn.active {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.microbe-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tests-loading {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+.tests-error {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.tests-results {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  margin-top: 1.5rem;
+}
+
+.results-table {
+  width: 100%;
+  max-width: 300px;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.results-table th, .results-table td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.result-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.view-btn, .download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.view-btn {
+  background: #10b981;
+  color: #fff;
+}
+
+.download-btn {
+  background: #8b5cf6;
+  color: #fff;
+}
+
+/* Modal (same as before) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.view-alpha-table {
+  margin: 1rem 0;
+}
+
+.view-alpha-table h4 {
+  margin-bottom: 0.25rem;
+}
+
+.view-alpha-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.view-alpha-table th, .view-alpha-table td {
+  border: 1px solid #d1d5db;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+.modal {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.modal h3 { margin-top: 0; color: #dc2626; }
+.modal-btn {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+.modal-btn:hover { background: #2563eb; }

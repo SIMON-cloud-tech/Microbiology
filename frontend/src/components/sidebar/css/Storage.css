@@ -1,0 +1,111 @@
+/* frontend/src/components/main/css/Storage.css */
+.storage-container {
+  padding: 1rem;
+}
+
+.storage-container h2 {
+  color: #0f172a;
+  margin-bottom: 1.5rem;
+}
+
+.storage-stats {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fff;
+  padding: 1.5rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  min-width: 120px;
+}
+
+.stat-card span {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.stat-card label {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.storage-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.storage-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.storage-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-archive {
+  background: #f59e0b;
+  color: #fff;
+}
+.btn-archive:hover:not(:disabled) {
+  background: #d97706;
+}
+
+.btn-restore {
+  background: #3b82f6;
+  color: #fff;
+}
+.btn-restore:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: #fff;
+}
+.btn-delete:hover:not(:disabled) {
+  background: #dc2626;
+}
+
+.storage-message {
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+.storage-note {
+  font-size: 0.9rem;
+  color: #475569;
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  line-height: 1.8;
+}
+
+.storage-note code {
+  background: #e2e8f0;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
